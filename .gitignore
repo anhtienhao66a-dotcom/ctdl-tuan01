@@ -1,0 +1,7 @@
+cat << 'EOF' > .gitignore
+*.exe
+*.o
+*.out
+*.log
+*.ans
+EOF
